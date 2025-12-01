@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projekat\\Csharp-Evroliga-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C7768D69-67F9-4A68-AB7F-2717D6005867}|Nikola Marusic projekat programiranje\\Nikola Marusic projekat programiranje.csproj|c:\\projekat\\csharp-evroliga-main\\nikola marusic projekat programiranje\\timovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7768D69-67F9-4A68-AB7F-2717D6005867}|Nikola Marusic projekat programiranje\\Nikola Marusic projekat programiranje.csproj|solutionrelative:nikola marusic projekat programiranje\\timovi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7768D69-67F9-4A68-AB7F-2717D6005867}|Nikola Marusic projekat programiranje\\Nikola Marusic projekat programiranje.csproj|C:\\Projekat\\Csharp-Evroliga-main\\nikola marusic projekat programiranje\\tim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7768D69-67F9-4A68-AB7F-2717D6005867}|Nikola Marusic projekat programiranje\\Nikola Marusic projekat programiranje.csproj|solutionrelative:nikola marusic projekat programiranje\\tim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C7768D69-67F9-4A68-AB7F-2717D6005867}|Nikola Marusic projekat programiranje\\Nikola Marusic projekat programiranje.csproj|C:\\Projekat\\Csharp-Evroliga-main\\nikola marusic projekat programiranje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C7768D69-67F9-4A68-AB7F-2717D6005867}|Nikola Marusic projekat programiranje\\Nikola Marusic projekat programiranje.csproj|solutionrelative:nikola marusic projekat programiranje\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Projekat\\Csharp-Evroliga-main\\Nikola Marusic projekat programiranje\\Form1.cs",
+              "RelativeDocumentMoniker": "Nikola Marusic projekat programiranje\\Form1.cs",
+              "ToolTip": "C:\\Projekat\\Csharp-Evroliga-main\\Nikola Marusic projekat programiranje\\Form1.cs",
+              "RelativeToolTip": "Nikola Marusic projekat programiranje\\Form1.cs",
+              "ViewState": "AQIAAL4BAAAAAAAAAAAgwMYBAAAHAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-11-12T00:39:36.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tim.cs",
+              "DocumentMoniker": "C:\\Projekat\\Csharp-Evroliga-main\\Nikola Marusic projekat programiranje\\Tim.cs",
+              "RelativeDocumentMoniker": "Nikola Marusic projekat programiranje\\Tim.cs",
+              "ToolTip": "C:\\Projekat\\Csharp-Evroliga-main\\Nikola Marusic projekat programiranje\\Tim.cs",
+              "RelativeToolTip": "Nikola Marusic projekat programiranje\\Tim.cs",
+              "ViewState": "AQIAABIAAAAAAAAAAAAowB0AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:39:37.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Timovi.cs",
+              "DocumentMoniker": "C:\\Projekat\\Csharp-Evroliga-main\\Nikola Marusic projekat programiranje\\Timovi.cs",
+              "RelativeDocumentMoniker": "Nikola Marusic projekat programiranje\\Timovi.cs",
+              "ToolTip": "C:\\Projekat\\Csharp-Evroliga-main\\Nikola Marusic projekat programiranje\\Timovi.cs",
+              "RelativeToolTip": "Nikola Marusic projekat programiranje\\Timovi.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T00:39:37.603Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

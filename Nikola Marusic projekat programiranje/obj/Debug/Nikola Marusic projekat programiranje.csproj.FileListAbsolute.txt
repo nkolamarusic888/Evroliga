@@ -1,0 +1,52 @@
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.AssemblyReference.cache
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.SuggestedBindingRedirects.cache
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Form1.resources
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Properties.Resources.resources
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.GenerateResource.cache
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.CoreCompileInputs.cache
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe.config
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.pdb
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.exe
+C:\Users\jovan\OneDrive\Dokumenti\test\klase apstraktne\projekat\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.pdb
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.AssemblyReference.cache
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.SuggestedBindingRedirects.cache
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Form1.resources
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.GenerateResource.cache
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.exe
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.pdb
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe.config
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.pdb
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Properties.Resources.resources
+C:\Users\jovan\OneDrive\Dokumenti\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.CoreCompileInputs.cache
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe.config
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.pdb
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.AssemblyReference.cache
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Form1.resources
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Properties.Resources.resources
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.GenerateResource.cache
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.CoreCompileInputs.cache
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.exe
+D:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.pdb
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe.config
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.pdb
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.AssemblyReference.cache
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Form1.resources
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Properties.Resources.resources
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.GenerateResource.cache
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.CoreCompileInputs.cache
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.exe
+C:\Nikola Marusic projekat programiranje\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.pdb
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe.config
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.exe
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\bin\Debug\Nikola Marusic projekat programiranje.pdb
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.AssemblyReference.cache
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Form1.resources
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\obj\Debug\Nikola_Marusic_projekat_programiranje.Properties.Resources.resources
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.GenerateResource.cache
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.csproj.CoreCompileInputs.cache
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.exe
+C:\Projekat\Csharp-Evroliga-main\Nikola Marusic projekat programiranje\obj\Debug\Nikola Marusic projekat programiranje.pdb
